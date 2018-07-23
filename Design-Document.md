@@ -8,25 +8,25 @@ A user opens the web app when they need to complete a group project, and they gi
 
 # Technical
 ## Models
-User
-Project
-Progress Bar
+- User
+- Project
+- Progress Bar
 ​
 ## Views
-Home
-Project
-Login/Signup
-User?
+- Home
+- Project
+- Login/Signup
+- User?
 
 ​
 ## Routes
-Home - GET `/`
-Project - GET `/:ID`
+- Home - GET `/`
+- Project - GET `/:ID`
         - PUT `/:ID`
         - DELETE `/:ID`
-New Project - POST `/new`
-Login -  POST `/login`
-Signup - POST `/signup`
+- New Project - POST `/new`
+- Login -  POST `/login`
+- Signup - POST `/signup`
 
 ​
 
