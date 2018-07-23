@@ -1,43 +1,52 @@
 # GroupSplit
-[1-2 sentence description of the web app]
-​
+This web application allows you to see the amount of work each member does for a group project, and complete tasks.
 ## Audience
-[Who cares/uses it? why?]
+Anyone in need of evenly distributing work for a group or team project can use this app.
 ​
 ## Experience
-A user opens the web app... [complete this thought]
-​
+A user opens the web app when they need to complete a group project, and they give a list of steps/tasks to be completed. In the end, you are able to see each member's progress and what they completed.
+
 # Technical
 ## Models
-[What data are we dealing with? What classes will we create for that data?]
+User
+Project
+Progress Bar
 ​
 ## Views
-[What custom views do we need to create? Include pictures of your prototypes/sketches!]
+Home
+Project
+Login/Signup
+User?
+
 ​
 ## Routes
-[What routes will we need? What will they do?]
+Home - GET `/`
+Project - GET `/:ID`
+        - PUT `/:ID`
+        - DELETE `/:ID`
+New Project - POST `/new`
+Login -  POST `/login`
+Signup - POST `/signup`
+
 ​
-## Other
-[Any other frameworks / things we will need? Helpers? Services?]
+
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
-[List of tasks needed to be complete before you can start user testing]
-- task 1
-- task 2
-- task 3
-- [...]
+- basic home page
+- CRUD for User
+- CRUD for Project
+- making groups for projects
+
 ​
 ## Week 5 - Finish Features
-[List of tasks to complete the implementation of features]
-- task 1
-- task 2
-- task 3
-- [...]
+- progress bar
+- optimizing routes
+- styling with css
 ​
 ## Week 6 - Polish
-[List of tasks needed to polish and launch on a live server]
-- task 1
-- task 2
-- task 3
-- [...]
+- additional css styling
+- push first build
+- test everything
+- try to break it
+- fix anything that breaks
