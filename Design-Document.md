@@ -41,8 +41,11 @@ A user opens the web app when they need to complete a group project, and they gi
 ​
 ## Week 5 - Finish Features
 - progress bar
+- sharing projects with others
 - optimizing routes
 - styling with css
+- rewrite as promises?
+- get rid of bootstrap?
 ​
 ## Week 6 - Polish
 - additional css styling
